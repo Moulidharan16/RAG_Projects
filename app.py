@@ -83,8 +83,8 @@ app = get_langgraph_app()
 
 # --- Streamlit UI Setup ---
 
-st.set_page_config(page_title="Academic QA", layout="centered")
-st.title("💬 Academic QA")
+st.set_page_config(page_title="GigaMe FQA", layout="centered")
+st.title("💬 GigaMe FQA")
 
 # Initialize session state for messages and thread ID
 if "messages" not in st.session_state:
